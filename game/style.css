@@ -1,0 +1,187 @@
+/* The Lanternkeeper — page styling: ink-dark stone, parchment text, one
+   emerald reserved for the way out. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #07090f;
+  color: #e8e2d0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#layout {
+  display: flex;
+  gap: 18px;
+  width: 1280px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  align-items: flex-start;
+}
+
+#stage {
+  position: relative;
+  flex: 0 0 920px;
+}
+
+#view {
+  display: block;
+  width: 920px;
+  height: 620px;
+  background: #0b0e14;
+  border: 2px solid #2c3850;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#sidebar {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+#sidebar h1 {
+  margin: 2px 0 4px;
+  font-size: 30px;
+  letter-spacing: 0.5px;
+  color: #ffcf7a;
+}
+
+#tagline {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  font-style: italic;
+  color: #a9b4c8;
+  line-height: 1.45;
+}
+
+#hud-level {
+  margin: 0 0 8px;
+  font-size: 19px;
+  color: #2ee6a8;
+}
+
+#hud {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 14px;
+  margin: 0 0 12px;
+}
+
+#hud div {
+  background: #101623;
+  border: 1px solid #26314a;
+  border-radius: 7px;
+  padding: 6px 10px;
+}
+
+#hud dt {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8d99b0;
+}
+
+#hud dd {
+  margin: 2px 0 0;
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+  color: #fdf6df;
+}
+
+#minimap {
+  display: block;
+  width: 264px;
+  height: 212px;
+  background: #0d1119;
+  border: 2px solid #2c3850;
+  border-radius: 8px;
+}
+
+#message {
+  min-height: 40px;
+  margin: 10px 0 8px;
+  font-size: 15.5px;
+  line-height: 1.4;
+  color: #ffd9a0;
+}
+
+#restart-button, #overlay-button {
+  font: inherit;
+  font-size: 15px;
+  background: #22304a;
+  color: #fdf6df;
+  border: 1px solid #43598a;
+  border-radius: 7px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+#restart-button:hover, #overlay-button:hover { background: #2c4066; }
+
+#controls {
+  margin-top: 12px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #97a3ba;
+}
+
+#controls strong { color: #d9cfae; }
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 8, 14, 0.72);
+  border-radius: 10px;
+}
+
+#overlay.shown { display: flex; }
+
+#overlay-card {
+  background: #131b2c;
+  border: 2px solid #2ee6a8;
+  border-radius: 12px;
+  padding: 26px 34px;
+  text-align: center;
+  max-width: 460px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+}
+
+#overlay-card h2 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  color: #2ee6a8;
+}
+
+#overlay-card .overlay-sub { margin: 0 0 14px; color: #c8d2e4; font-size: 16px; }
+
+#overlay-card .stats {
+  margin: 0 auto 14px;
+  border-collapse: collapse;
+  font-size: 17px;
+}
+
+#overlay-card .stats td {
+  padding: 4px 14px;
+  text-align: left;
+}
+
+#overlay-card .stats td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #ffcf7a;
+}
+
+#overlay-card .overlay-note { font-size: 13.5px; color: #8d99b0; margin: 0 0 16px; }
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

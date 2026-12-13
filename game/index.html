@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lanternkeeper — a maze of light and stone</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="layout">
+  <section id="stage">
+    <canvas id="view" width="920" height="620" aria-label="The Lanternkeeper: walk the lantern-lit maze to the emerald way out"></canvas>
+    <div id="overlay"><div id="overlay-card"></div></div>
+  </section>
+  <aside id="sidebar">
+    <h1>The Lanternkeeper</h1>
+    <p id="tagline">A maze of light and stone. The map remembers where your lantern has been.</p>
+    <h2 id="hud-level">Level 1</h2>
+    <dl id="hud">
+      <div><dt>Time</dt><dd id="hud-time">00:00.0</dd></div>
+      <div><dt>Steps</dt><dd id="hud-steps">0</dd></div>
+      <div><dt>Score</dt><dd id="hud-score">1000</dd></div>
+      <div><dt>Brass keys</dt><dd id="hud-keys">—</dd></div>
+      <div><dt>Lantern</dt><dd id="hud-lamp">Steady</dd></div>
+      <div><dt>Map explored</dt><dd id="hud-explored">0%</dd></div>
+    </dl>
+    <canvas id="minimap" width="264" height="212" aria-label="Explored map of the maze"></canvas>
+    <p id="message" role="status"></p>
+    <button id="restart-button" type="button">Restart level (R)</button>
+    <p id="controls">
+      <strong>Move</strong> with the arrow keys or WASD — or click any corridor
+      your map already knows and the keeper will walk there.<br>
+      <strong>Brass keys</strong> open <strong>locked gates</strong>.
+      <strong>Lamp oil</strong> widens your light. The
+      <strong>wayfinder compass</strong> marks the way out on your map.<br>
+      Time and steps drain your score: a wrong turn is never free.
+    </p>
+  </aside>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
