@@ -1,6 +1,11 @@
 # The Lanternkeeper
 
-A maze game of light and stone, built for make.fun's *best maze game* bounty.
+[![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/zhoulh115-a11y/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/zhoulh115-a11y/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+
+A maze game of light and stone, built for make.fun's
+[*best maze game* bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 You are the lantern keeper of a drowned abbey's grounds. Each night the
 hedges and vaults rearrange themselves into a fresh labyrinth; each night you
